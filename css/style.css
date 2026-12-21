@@ -1,0 +1,281 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  color: #222;
+  line-height: 1.5;
+  background-color: #fff;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 헤더 */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.header-inner {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo a {
+  font-size: 22px;
+  font-weight: 800;
+  color: #2d5a27;
+}
+
+.nav {
+  display: flex;
+  gap: 24px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.nav a:hover {
+  color: #2d5a27;
+}
+
+/* 메인 배너 */
+.main-banner {
+  position: relative;
+  width: 100%;
+  height: 460px;
+  overflow: hidden;
+  background-color: #f4f4f4;
+}
+
+.main-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0.15) 60%);
+  display: flex;
+  align-items: center;
+}
+
+.banner-text {
+  color: #fff;
+  max-width: 520px;
+}
+
+.banner-text .badge {
+  display: inline-block;
+  background: #2d5a27;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.banner-text h2 {
+  font-size: 38px;
+  line-height: 1.25;
+  margin-bottom: 12px;
+}
+
+.banner-text p {
+  font-size: 17px;
+  opacity: 0.92;
+}
+
+/* 공통 섹션 */
+.section {
+  padding: 70px 0;
+}
+
+.bg-light {
+  background-color: #f8f9f7;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-header h2 {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.section-header p {
+  color: #666;
+  font-size: 15px;
+}
+
+/* 상품 그리드 (MD 추천, 겨울 제철 반찬) */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
+
+.thumb-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #f2f2f2;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.thumb-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.product-info {
+  padding: 14px 4px;
+}
+
+.product-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.product-desc {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.product-price {
+  font-size: 17px;
+  font-weight: 800;
+  color: #222;
+}
+
+/* 반찬 순위 그리드 */
+.ranking-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.rank-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #2d5a27;
+  color: #fff;
+  font-weight: 800;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* 고객센터 & 푸터 */
+.footer {
+  background-color: #f4f5f4;
+  border-top: 1px solid #e5e5e5;
+  padding: 50px 0;
+  color: #444;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.cs-box h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.cs-phone {
+  font-size: 28px;
+  font-weight: 800;
+  color: #2d5a27;
+  margin-bottom: 10px;
+}
+
+.cs-box p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.company-info {
+  font-size: 13px;
+  color: #777;
+  line-height: 1.8;
+}
+
+.company-info strong {
+  color: #333;
+}
+
+/* 반응형 */
+@media (max-width: 900px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ranking-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .banner-text h2 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 540px) {
+  .nav {
+    display: none;
+  }
+  .product-grid,
+  .ranking-grid {
+    grid-template-columns: 1fr;
+  }
+  .main-banner {
+    height: 360px;
+  }
+}

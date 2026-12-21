@@ -1,0 +1,93 @@
+{
+  "banner": {
+    "badge": "겨울 한정 기획전",
+    "title": "집밥이 생각나는 계절,\n정성 가득 겨울 반찬",
+    "desc": "신선한 제철 재료로 오늘 만든 반찬을 문 앞까지 전해드려요.",
+    "img": "https://placehold.co/1920x460/2d5a27/ffffff?text=Main+Banner+(img/banner.jpg)"
+  },
+  "mdRecommend": [
+    {
+      "title": "한돈 제육볶음",
+      "desc": "매콤달콤한 특제 양념으로 볶아낸 밥도둑",
+      "price": 12900,
+      "img": "https://placehold.co/400x400/e8efe6/2d5a27?text=MD+1+(img/md1.jpg)"
+    },
+    {
+      "title": "국내산 멸치볶음",
+      "desc": "바삭하고 고소한 남녀노소 인기 밑반찬",
+      "price": 6800,
+      "img": "https://placehold.co/400x400/e8efe6/2d5a27?text=MD+2+(img/md2.jpg)"
+    },
+    {
+      "title": "소고기 장조림",
+      "desc": "부드럽게 찢어 넣은 홍두깨살과 메추리알",
+      "price": 13500,
+      "img": "https://placehold.co/400x400/e8efe6/2d5a27?text=MD+3+(img/md3.jpg)"
+    },
+    {
+      "title": "두부조림",
+      "desc": "자작한 양념이 쏙 밴 촉촉한 국내산 두부",
+      "price": 7500,
+      "img": "https://placehold.co/400x400/e8efe6/2d5a27?text=MD+4+(img/md4.jpg)"
+    }
+  ],
+  "winterMenu": [
+    {
+      "title": "겨울 시금치나물",
+      "desc": "달큰한 겨울 시금치를 고소하게 무친 나물",
+      "price": 5900,
+      "img": "https://placehold.co/400x400/dce7ec/244757?text=Winter+1+(img/winter1.jpg)"
+    },
+    {
+      "title": "얼큰 소고기 무국",
+      "desc": "겨울 무로 시원하고 칼칼하게 끓여낸 국물",
+      "price": 9800,
+      "img": "https://placehold.co/400x400/dce7ec/244757?text=Winter+2+(img/winter2.jpg)"
+    },
+    {
+      "title": "매콤 코다리조림",
+      "desc": "쫄깃한 코다리에 매콤한 양념이 어우러진 일품요리",
+      "price": 14500,
+      "img": "https://placehold.co/400x400/dce7ec/244757?text=Winter+3+(img/winter3.jpg)"
+    },
+    {
+      "title": "봄동 겉절이",
+      "desc": "아삭하고 고소한 겨울 별미 겉절이",
+      "price": 6900,
+      "img": "https://placehold.co/400x400/dce7ec/244757?text=Winter+4+(img/winter4.jpg)"
+    }
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "title": "한돈 목살 김치찜",
+      "desc": "푹 익은 묵은지와 부드러운 목살의 조화",
+      "price": 15900,
+      "img": "https://placehold.co/400x400/f7efe5/6e471b?text=Rank+1+(img/rank1.jpg)"
+    },
+    {
+      "rank": 2,
+      "title": "진미채볶음",
+      "desc": "부드럽고 매콤달콤한 스테디셀러 밑반찬",
+      "price": 8200,
+      "img": "https://placehold.co/400x400/f7efe5/6e471b?text=Rank+2+(img/rank2.jpg)"
+    },
+    {
+      "rank": 3,
+      "title": "계란말이",
+      "desc": "아이들도 좋아하는 도톰하고 부드러운 계란말이",
+      "price": 7200,
+      "img": "https://placehold.co/400x400/f7efe5/6e471b?text=Rank+3+(img/rank3.jpg)"
+    }
+  ],
+  "customerCenter": {
+    "title": "고객센터",
+    "phone": "1588-3754",
+    "hours": "평일 08:30 ~ 17:30 (점심시간 12:00 ~ 13:00)",
+    "holiday": "토/일/공휴일 휴무",
+    "email": "help@zipbanchan.example",
+    "company": "집반찬연구소 (예시 데모 페이지)",
+    "address": "서울특별시 종로구 예시로 123",
+    "copyright": "© 2026 집반찬연구소 Clone. All rights reserved."
+  }
+}

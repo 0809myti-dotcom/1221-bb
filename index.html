@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>집반찬연구소</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 상단 헤더 -->
+  <header class="header">
+    <div class="container header-inner">
+      <h1 class="logo">
+        <a href="#">집반찬연구소</a>
+      </h1>
+      <nav class="nav">
+        <a href="#md-pick">MD 추천</a>
+        <a href="#winter-menu">겨울 제철 반찬</a>
+        <a href="#ranking">반찬 순위</a>
+        <a href="#cs-footer">고객센터</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. 메인 배너 -->
+    <section class="main-banner" id="main-banner">
+      <!-- JS(fetch)로 렌더링 -->
+    </section>
+
+    <!-- 2. MD 추천 -->
+    <section class="section container" id="md-pick">
+      <div class="section-header">
+        <h2>MD 추천</h2>
+        <p>매일 먹어도 질리지 않는 집반찬연구소의 추천 메뉴</p>
+      </div>
+      <div class="product-grid" id="md-list"></div>
+    </section>
+
+    <!-- 3. 겨울 제철 반찬 -->
+    <section class="section bg-light" id="winter-menu">
+      <div class="container">
+        <div class="section-header">
+          <h2>겨울 제철 반찬</h2>
+          <p>추운 겨울, 따뜻하고 든든하게 즐기는 제철 한 끼</p>
+        </div>
+        <div class="product-grid" id="winter-list"></div>
+      </div>
+    </section>
+
+    <!-- 4. 반찬 순위 -->
+    <section class="section container" id="ranking">
+      <div class="section-header">
+        <h2>반찬 순위</h2>
+        <p>지금 가장 많이 사랑받는 인기 반찬</p>
+      </div>
+      <div class="ranking-grid" id="ranking-list"></div>
+    </section>
+  </main>
+
+  <!-- 5. 고객센터 및 푸터 -->
+  <footer class="footer" id="cs-footer">
+    <div class="container footer-inner" id="cs-content">
+      <!-- JS(fetch)로 렌더링 -->
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
